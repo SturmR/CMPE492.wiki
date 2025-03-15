@@ -40,6 +40,9 @@ To implement message similarity detection in the chat system, we propose the fol
 2. **Similarity Search** – Compare the new embedding against past messages stored in FAISS.
 3. **Threshold-Based Notification** – If the similarity score exceeds a threshold (e.g., 0.85), notify the user before sending.
 
-## **5. Conclusion**
+## **5. Language Support**
+The multilingual SBERT model of "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2" can be used as it has been trained on multiple languages, including Turkish, and works well for cross-lingual similarity tasks. 
+
+## **6. Conclusion**
 By using SBERT for generating sentence embeddings and FAISS for efficient similarity retrieval, we can build a fast, scalable, and accurate system for detecting duplicate messages in a chat application. This approach ensures a better user experience by reducing redundant discussions and encouraging more meaningful conversations.
 
